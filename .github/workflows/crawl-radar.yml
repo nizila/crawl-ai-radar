@@ -1,0 +1,31 @@
+name: Crawl4AI Deep Radar
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Crawl4AI and Chromium
+        run: |
+          pip install -U crawl4ai
+          python -m playwright install --with-deps chromium
+      - name: Run Crawl4AI Radar
+        run: python crawl_to_rss.py
+      - name: Commit RSS feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add crawl-ai-radar.xml
+          git diff --staged --quiet || git commit -m "Update Crawl4AI RSS feed"
+          git push
