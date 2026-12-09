@@ -3,161 +3,182 @@
   <channel>
     <title>Crawl4AI Deep Web Radar</title>
     <link>https://github.com/nizila/crawl-ai-radar</link>
-    <description>Automated Crawl4AI feed for AI tools, free APIs, uncensored models, exploits and security</description>
-    <lastBuildDate>Tue, 08 Dec 2026 20:10:02 +0000</lastBuildDate>
+    <description>Automated Crawl4AI feed for AI tools, models.dev, free APIs, uncensored models, CXSecurity exploits and security</description>
+    <lastBuildDate>Wed, 09 Dec 2026 08:38:03 +0000</lastBuildDate>
     <item>
       <title>[OpenRouter Models] Favicon for deepseek</title>
       <link>https://openrouter.ai/images/icons/brands/deepseek.svg?v=0a47d55e</link>
       <guid isPermaLink="true">https://openrouter.ai/images/icons/brands/deepseek.svg?v=0a47d55e</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
       <description>epseek.svg?v=0a47d55e)](https://openrouter.ai/discover) Models [Compare](https://openrouter.ai/compare)[Discover Models![Favicon for deepseek](https://openrouter.ai/images/icons/brands/deepseek.svg?v=0a47d55e)](https://openrouter.ai/discover) NewestAll variants Pinned ListTable NewestAll variantsPinned ListTable AllText476Image75Video32Speech51Decisions41Embeddings47Rerank13Transcription37Audio4More * [](https://openrouter.ai/meta-llama/llama-3.1-70b-instruct) [!</description>
     </item>
     <item>
       <title>[OpenRouter Models] Favicon for meta-llama</title>
       <link>https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994</link>
       <guid isPermaLink="true">https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>4131K context$0.72/M input tokens$0.72/M output tokens * [](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) [![Favicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 35.4B tokens [Translation (#38)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched w</description>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
+      <description>4131K context$0.72/M input tokens$0.72/M output tokens * [](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) [![Favicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 33.4B tokens [Translation (#39)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched w</description>
     </item>
     <item>
       <title>[OpenRouter Models] Meta: Llama 3.1 70B InstructLlama 3.1 70B Instruct</title>
       <link>https://openrouter.ai/meta-llama/llama-3.1-70b-instruct</link>
       <guid isPermaLink="true">https://openrouter.ai/meta-llama/llama-3.1-70b-instruct</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>avicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 70B InstructLlama 3.1 70B Instruct](https://openrouter.ai/meta-llama/llama-3.1-70b-instruct) 804M tokens [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong performance compared to leading closed-source models</description>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
+      <description>avicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 70B InstructLlama 3.1 70B Instruct](https://openrouter.ai/meta-llama/llama-3.1-70b-instruct) 805M tokens [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 70B instruct-tuned version is optimized for high quality dialogue usecases. It has demonstrated strong performance compared to leading closed-source models</description>
     </item>
     <item>
       <title>[OpenRouter Models] Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct</title>
       <link>https://openrouter.ai/meta-llama/llama-3.1-8b-instruct</link>
       <guid isPermaLink="true">https://openrouter.ai/meta-llama/llama-3.1-8b-instruct</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>avicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 35.4B tokens [Translation (#38)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to le</description>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
+      <description>avicon for meta-llama](https://openrouter.ai/images/icons/brands/meta.svg?v=e688b994)](https://openrouter.ai/meta-llama)[Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 33.4B tokens [Translation (#39)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to le</description>
     </item>
     <item>
-      <title>[OpenRouter Models] Translation (#38)</title>
+      <title>[OpenRouter Models] Translation (#39)</title>
       <link>https://openrouter.ai/rankings</link>
       <guid isPermaLink="true">https://openrouter.ai/rankings</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 35.4B tokens [Translation (#38)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to leading closed-source models in human evaluations. To read more abou</description>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
+      <description>Meta: Llama 3.1 8B InstructLlama 3.1 8B Instruct](https://openrouter.ai/meta-llama/llama-3.1-8b-instruct) 33.4B tokens [Translation (#39)](https://openrouter.ai/rankings) [Meta's latest class of model (Llama 3.1) launched with a variety of sizes &amp; flavors. This 8B instruct-tuned version is fast and efficient. It has demonstrated strong performance compared to leading closed-source models in human evaluations. To read more abou</description>
     </item>
     <item>
       <title>[OpenRouter Models] Favicon for mistralai</title>
       <link>https://openrouter.ai/images/icons/brands/mistral.svg?v=cc39e69a</link>
       <guid isPermaLink="true">https://openrouter.ai/images/icons/brands/mistral.svg?v=cc39e69a</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>ul 23, 2024131K context$0.02/M input tokens$0.04/M output tokens * [](https://openrouter.ai/mistralai/mistral-nemo) [![Favicon for mistralai](https://openrouter.ai/images/icons/brands/mistral.svg?v=cc39e69a)](https://openrouter.ai/mistralai)[Mistral: Mistral NemoMistral Nemo](https://openrouter.ai/mistralai/mistral-nemo) 24% off 402B tokens [Roleplay (#29)](https://openrouter.ai/rankings) [A 12B parameter model with a 128k token context length built by Mistral i</description>
+      <pubDate>Wed, 09 Dec 2026 08:37:50 +0000</pubDate>
+      <description>ul 23, 2024131K context$0.02/M input tokens$0.04/M output tokens * [](https://openrouter.ai/mistralai/mistral-nemo) [![Favicon for mistralai](https://openrouter.ai/images/icons/brands/mistral.svg?v=cc39e69a)](https://openrouter.ai/mistralai)[Mistral: Mistral NemoMistral Nemo](https://openrouter.ai/mistralai/mistral-nemo) 24% off 381B tokens [Roleplay (#31)](https://openrouter.ai/rankings) [A 12B parameter model with a 128k token context length built by Mistral i</description>
     </item>
     <item>
-      <title>[OpenRouter Models] Mistral: Mistral NemoMistral Nemo</title>
-      <link>https://openrouter.ai/mistralai/mistral-nemo</link>
-      <guid isPermaLink="true">https://openrouter.ai/mistralai/mistral-nemo</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>vicon for mistralai](https://openrouter.ai/images/icons/brands/mistral.svg?v=cc39e69a)](https://openrouter.ai/mistralai)[Mistral: Mistral NemoMistral Nemo](https://openrouter.ai/mistralai/mistral-nemo) 24% off 402B tokens [Roleplay (#29)](https://openrouter.ai/rankings) [A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portu</description>
+      <title>[Models.dev LLM Directory] GPT-6 Astra Healthcare</title>
+      <link>https://models.dev/models/openai/gpt-6-astra-healthcare</link>
+      <guid isPermaLink="true">https://models.dev/models/openai/gpt-6-astra-healthcare</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>rs) | 1,000,000 | 65,536 | | Yes | Yes | - | Yes | Closed | $1.00 / $2.70 | 2026-12-01 | 2026-12-01 | | [GPT-6 Astra Healthcare](https://models.dev/models/openai/gpt-6-astra-healthcare)openai/gpt-6-astra-healthcare | [ OpenAI](https://models.dev/labs/openai) | [2](https://models.dev/models/openai/gpt-6-astra-healthcare#providers) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $10.00 / $50.00 | 2026-11-24 | 2026-11-24</description>
     </item>
     <item>
-      <title>[OpenRouter Models] OpenAI: GPT-4o-mini (2024-07-18)GPT-4o-mini (2024-07-18)</title>
-      <link>https://openrouter.ai/openai/gpt-4o-mini-2024-07-18</link>
-      <guid isPermaLink="true">https://openrouter.ai/openai/gpt-4o-mini-2024-07-18</guid>
-      <pubDate>Tue, 08 Dec 2026 20:09:55 +0000</pubDate>
-      <description>kens$0.0228/M output tokens * [](https://openrouter.ai/openai/gpt-4o-mini-2024-07-18) [](https://openrouter.ai/openai)[OpenAI: GPT-4o-mini (2024-07-18)GPT-4o-mini (2024-07-18)](https://openrouter.ai/openai/gpt-4o-mini-2024-07-18) 10.2B tokens [GPT-4o mini is OpenAI's newest model after GPT-4 Omni, supporting both text and image inputs with text outputs. As their most advanced small model, it is many multiples more affordable than other recent frontier models, and more than 60% cheape</description>
+      <title>[Models.dev LLM Directory] GPT-6.1 Sol Healthcare</title>
+      <link>https://models.dev/models/openai/gpt-6.1-sol-healthcare</link>
+      <guid isPermaLink="true">https://models.dev/models/openai/gpt-6.1-sol-healthcare</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $10.00 / $50.00 | 2026-11-24 | 2026-11-24 | | [GPT-6.1 Sol Healthcare](https://models.dev/models/openai/gpt-6.1-sol-healthcare)openai/gpt-6.1-sol-healthcare | [ OpenAI](https://models.dev/labs/openai) | [2](https://models.dev/models/openai/gpt-6.1-sol-healthcare#providers) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $2.00 / $10.00 | 2026-11-24 | 2026-11-24 |</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] GPT-6.2 Astra Healthcare</title>
+      <link>https://models.dev/models/openai/gpt-6.2-astra-healthcare</link>
+      <guid isPermaLink="true">https://models.dev/models/openai/gpt-6.2-astra-healthcare</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>s) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $2.00 / $10.00 | 2026-11-24 | 2026-11-24 | | [GPT-6.2 Astra Healthcare](https://models.dev/models/openai/gpt-6.2-astra-healthcare)openai/gpt-6.2-astra-healthcare | [ OpenAI](https://models.dev/labs/openai) | [2](https://models.dev/models/openai/gpt-6.2-astra-healthcare#providers) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $8.00 / $40.00 | 2026-11-24 | 2026-11-2</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] GPT-6.2 Sol Healthcare</title>
+      <link>https://models.dev/models/openai/gpt-6.2-sol-healthcare</link>
+      <guid isPermaLink="true">https://models.dev/models/openai/gpt-6.2-sol-healthcare</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>s) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $8.00 / $40.00 | 2026-11-24 | 2026-11-24 | | [GPT-6.2 Sol Healthcare](https://models.dev/models/openai/gpt-6.2-sol-healthcare)openai/gpt-6.2-sol-healthcare | [ OpenAI](https://models.dev/labs/openai) | [2](https://models.dev/models/openai/gpt-6.2-sol-healthcare#providers) | 1,050,000 | 128,000 | | Yes | Yes | - | No | Closed | $2.00 / $10.00 | 2026-11-24 | 2026-11-24 |</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] Gemini 4 Hydrogen</title>
+      <link>https://models.dev/models/google/gemini-4-hydrogen</link>
+      <guid isPermaLink="true">https://models.dev/models/google/gemini-4-hydrogen</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>s) | 1,000,000 | 262,144 | | Yes | Yes | - | Yes | Closed | $0.00 / $0.00 | 2026-11-16 | 2026-11-16 | | [Gemini 4 Hydrogen](https://models.dev/models/google/gemini-4-hydrogen)google/gemini-4-hydrogen | [ Google](https://models.dev/labs/google) | [32](https://models.dev/models/google/gemini-4-hydrogen#providers) | 1,048,576 | 65,536 | | Yes | Yes | - | No | Closed | $0.75 / $3.75 | 2026-11-12 | 2026-11-12 | | [Ultr</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] Claude Fable 5.2</title>
+      <link>https://models.dev/models/anthropic/claude-fable-5-2</link>
+      <guid isPermaLink="true">https://models.dev/models/anthropic/claude-fable-5-2</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>rs) | 1,048,576 | 65,536 | | Yes | Yes | - | No | Closed | $1.648 / $8.24 | 2026-11-10 | 2026-11-10 | | [Claude Fable 5.2](https://models.dev/models/anthropic/claude-fable-5-2)anthropic/claude-fable-5-2 | [ Anthropic](https://models.dev/labs/anthropic) | [44](https://models.dev/models/anthropic/claude-fable-5-2#providers) | 1,000,000 | 128,000 | | Yes | Yes | - | No | Closed | $3.20 / $16.00 | 2026-11-09 | 2026-11-09</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] DeepSeek V4.1 Flash 1017</title>
+      <link>https://models.dev/models/deepseek/deepseek-v4.1-flash-1017</link>
+      <guid isPermaLink="true">https://models.dev/models/deepseek/deepseek-v4.1-flash-1017</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>Yes | [Open](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) | $0.00 / $0.00 | 2026-10-19 | 2026-10-19 | | [DeepSeek V4.1 Flash 1017](https://models.dev/models/deepseek/deepseek-v4.1-flash-1017)deepseek/deepseek-v4.1-flash-1017 | [ DeepSeek](https://models.dev/labs/deepseek) | [175](https://models.dev/models/deepseek/deepseek-v4.1-flash-1017#providers) | 1,000,000 | 384,000 | | Yes | Yes | - | Yes | [Open](https://huggingface.co/deepseek-a</description>
+    </item>
+    <item>
+      <title>[Models.dev LLM Directory] Swiss AI Initiative</title>
+      <link>https://models.dev/labs/swiss-ai</link>
+      <guid isPermaLink="true">https://models.dev/labs/swiss-ai</guid>
+      <pubDate>Wed, 09 Dec 2026 08:37:52 +0000</pubDate>
+      <description>| 2026-10-16 | | [Apertus v1.5 8B](https://models.dev/models/swiss-ai/apertus-v1.5-8b)swiss-ai/apertus-v1.5-8b | [ Swiss AI Initiative](https://models.dev/labs/swiss-ai) | [1](https://models.dev/models/swiss-ai/apertus-v1.5-8b#providers) | 262,144 | - | | Yes | Yes | - | Yes | [Open](https://huggingface.co/swiss-ai/Apertus-v1.5-8B) | $0.0238 / $0.119 | 2026-10-15 | 2026-10-15 | | [Muse Spark Open](https://mod</description>
     </item>
     <item>
       <title>[PapersWithCode Latest] Freehand: The Bitter Lesson Comes to Agent Harnesses</title>
       <link>https://huggingface.co/papers/2612.02442</link>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.02442</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:57 +0000</pubDate>
       <description>.co/papers/2612.02442) Submitted by ![](https://huggingface.co/avatars/adc8058678ed5585b850e67d9719dc08.svg) Yif29 ### [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442) A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger. [![MicrosoftResearch](https://</description>
     </item>
     <item>
       <title>[PapersWithCode Latest] Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</title>
       <link>https://huggingface.co/papers/2612.02332</link>
       <guid isPermaLink="true">https://huggingface.co/papers/2612.02332</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:57 +0000</pubDate>
       <description>pers/2612.02332) Submitted by ![](https://huggingface.co/avatars/482caed149d1373439503ea1ca8bfa48.svg) zhiyuanhucs ### [Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games](https://huggingface.co/papers/2612.02332) We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions, Lumine 2 pairs a 24-second recent history</description>
     </item>
     <item>
       <title>[PapersWithCode Latest] TradingAgents: Multi-Agents LLM Financial Trading Framework</title>
       <link>https://huggingface.co/papers/2412.20138</link>
       <guid isPermaLink="true">https://huggingface.co/papers/2412.20138</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:57 +0000</pubDate>
       <description>/cdn-thumbnails.huggingface.co/social-thumbnails/papers/2412.20138.png) ](https://huggingface.co/papers/2412.20138) ### [TradingAgents: Multi-Agents LLM Financial Trading Framework](https://huggingface.co/papers/2412.20138) A multi-agent framework using large language models for stock trading simulates real-world trading firms, improving performance metrics like cumulative returns and Sharpe ratio. * * * * ![](https://cdn-avatars.huggingface.co/v1/production/uploads/619b</description>
     </item>
     <item>
       <title>[PapersWithCode Latest] Harness^2: Recursive Agent Harnessing for an Open World</title>
       <link>https://huggingface.co/papers/2610.14224</link>
       <guid isPermaLink="true">https://huggingface.co/papers/2610.14224</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:00 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:57 +0000</pubDate>
       <description>o/papers/2610.14224) Submitted by ![](https://huggingface.co/avatars/dbde45208c735ffe6febef6802bc1f3d.svg) ruiyaox ### [Harness^2: Recursive Agent Harnessing for an Open World](https://huggingface.co/papers/2610.14224) Harness² improves agent execution harnesses through recursive task-level refinement and continual harness-level learning, boosting performance across benchmarks without ground-truth verifiers. [![google](https://cdn-avatars.huggingface.co/v1/production/upload</description>
-    </item>
-    <item>
-      <title>[PapersWithCode Latest] OpenDevin: An Open Platform for AI Software Developers as Generalist Agents</title>
-      <link>https://huggingface.co/papers/2407.16741</link>
-      <guid isPermaLink="true">https://huggingface.co/papers/2407.16741</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:00 +0000</pubDate>
-      <description>![](https://cdn-avatars.huggingface.co/v1/production/uploads/1674929746905-60f1abe7544c2adfd699860c.jpeg) akhaliq ### [OpenDevin: An Open Platform for AI Software Developers as Generalist Agents](https://huggingface.co/papers/2407.16741) OpenDevin is a platform for developing AI agents that interact with the world by writing code, using command lines, and browsing the web, with support for multiple agents and evaluation benchmarks. * ![](https://huggingface.co/avatars/1489d8a51f02279a3609c1</description>
     </item>
     <item>
       <title>[Exploit-DB] Exploit Database</title>
       <link>https://www.exploit-db.com/images/spider-white.png</link>
       <guid isPermaLink="true">https://www.exploit-db.com/images/spider-white.png</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>[ ![Exploit Database](https://www.exploit-db.com/images/spider-white.png) ](https://www.exploit-db.com/) # [ Exploit Database ](https://www.exploit-db.com/) * [ Exploits ](https://www.exploit-db.com/) * [ GHDB ](https://www.exploit-db.com/google-hacking-database) * [ Papers ](https://www.exploit-db.com/papers) * [ Shellcod</description>
     </item>
     <item>
       <title>[Exploit-DB] Liliane Zukerman</title>
       <link>https://www.exploit-db.com/</link>
       <guid isPermaLink="true">https://www.exploit-db.com/</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>www.exploit-db.com/exploits/52705) | [Remote](https://www.exploit-db.com/) | [Python](https://www.exploit-db.com/) | [Liliane Zukerman](https://www.exploit-db.com/) | | 2026-10-22 | [](https://www.exploit-db.com/download/52704) | | | [PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52704) | [Remote](https://www.exploit-db.com/) | [PHP](https://www.exploit-db.com/) | [O</description>
     </item>
     <item>
       <title>[Exploit-DB] SearchSploit Manual</title>
       <link>https://www.exploit-db.com/searchsploit</link>
       <guid isPermaLink="true">https://www.exploit-db.com/searchsploit</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>[ Shellcodes ](https://www.exploit-db.com/shellcodes) * * * * [ Search EDB ](https://www.exploit-db.com/search) * [ SearchSploit Manual ](https://www.exploit-db.com/searchsploit) * [ Submissions ](https://www.exploit-db.com/submit) * * * * [ Online Training ](https://www.offsec.com/?utm_source=edb&amp;utm_medium=web&amp;utm_campaign=www) [ ![Exploit Database](https://www.exploit-db.com/images/edb-logo.png) ](https://www.exploit-db.co</description>
     </item>
     <item>
       <title>[Exploit-DB] Exploit Database</title>
       <link>https://www.exploit-db.com/images/edb-logo.png</link>
       <guid isPermaLink="true">https://www.exploit-db.com/images/edb-logo.png</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>m/submit) * * * * [ Online Training ](https://www.offsec.com/?utm_source=edb&amp;utm_medium=web&amp;utm_campaign=www) [ ![Exploit Database](https://www.exploit-db.com/images/edb-logo.png) ](https://www.exploit-db.com/) * [ Stats ](https://www.exploit-db.com/exploit-database-statistics) * [ About Us ](https://www.exploit-db.com/) [ About Exploit-DB ](https://www.exploit-db.com/about-exploit-db) [ Exploit-DB History ](https://www.exploit-db.</description>
     </item>
     <item>
       <title>[Exploit-DB] Exploit-DB History</title>
       <link>https://www.exploit-db.com/history</link>
       <guid isPermaLink="true">https://www.exploit-db.com/history</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>istics) * [ About Us ](https://www.exploit-db.com/) [ About Exploit-DB ](https://www.exploit-db.com/about-exploit-db) [ Exploit-DB History ](https://www.exploit-db.com/history) [ FAQ ](https://www.exploit-db.com/faq) * [ Search ](https://www.exploit-db.com/) Type [ **Clear** ](https://www.exploit-db.com/) Platform [ **Clear** ](https://www.exploit-db.com/) Author [ **Clear** ](https://www.exploit-db.com/) Port [ **Clear** ](htt</description>
     </item>
     <item>
       <title>[Exploit-DB] Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)</title>
       <link>https://www.exploit-db.com/exploits/52705</link>
       <guid isPermaLink="true">https://www.exploit-db.com/exploits/52705</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>| --- | --- | --- | --- | --- | --- | --- | | 2026-11-11 | [](https://www.exploit-db.com/download/52705) | | | [Ruflo MCP Bridge 3.16.2 - 'RufRoot' Unauthenticated Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52705) | [Remote](https://www.exploit-db.com/) | [Python](https://www.exploit-db.com/) | [Liliane Zukerman](https://www.exploit-db.com/) | | 2026-10-22 | [](https://www.exploit-db.com/download/52704) | | | [PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (</description>
     </item>
     <item>
       <title>[Exploit-DB] PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (RCE)</title>
       <link>https://www.exploit-db.com/exploits/52704</link>
       <guid isPermaLink="true">https://www.exploit-db.com/exploits/52704</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:37:58 +0000</pubDate>
       <description>ne Zukerman](https://www.exploit-db.com/) | | 2026-10-22 | [](https://www.exploit-db.com/download/52704) | | | [PHP &gt; 5.4 - 'PHP2Shell' Remote Code Execution (RCE)](https://www.exploit-db.com/exploits/52704) | [Remote](https://www.exploit-db.com/) | [PHP](https://www.exploit-db.com/) | [OffSec](https://www.exploit-db.com/) | | 2026-10-21 | [](https://www.exploit-db.com/download/52703) | | | [pizzafy-1.0 - SQL Injection (SQLi)](https://www.exploit-db.c</description>
-    </item>
-    <item>
-      <title>[Exploit-DB] pizzafy-1.0 - SQL Injection (SQLi)</title>
-      <link>https://www.exploit-db.com/exploits/52703</link>
-      <guid isPermaLink="true">https://www.exploit-db.com/exploits/52703</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
-      <description>| [OffSec](https://www.exploit-db.com/) | | 2026-10-21 | [](https://www.exploit-db.com/download/52703) | | | [pizzafy-1.0 - SQL Injection (SQLi)](https://www.exploit-db.com/exploits/52703) | [WebApps](https://www.exploit-db.com/) | [Multiple](https://www.exploit-db.com/) | [nu11secur1ty](https://www.exploit-db.com/) | | 2026-10-21 | [](https://www.exploit-db.com/download/52701) | | | [South River Technologies Titan MFT Server 26.0.0</description>
-    </item>
-    <item>
-      <title>[Exploit-DB] South River Technologies Titan MFT Server 26.0.0 - Code Execution</title>
-      <link>https://www.exploit-db.com/exploits/52701</link>
-      <guid isPermaLink="true">https://www.exploit-db.com/exploits/52701</guid>
-      <pubDate>Tue, 08 Dec 2026 20:10:01 +0000</pubDate>
-      <description>u11secur1ty](https://www.exploit-db.com/) | | 2026-10-21 | [](https://www.exploit-db.com/download/52701) | | | [South River Technologies Titan MFT Server 26.0.0 - Code Execution](https://www.exploit-db.com/exploits/52701) | [Remote](https://www.exploit-db.com/) | [Windows](https://www.exploit-db.com/) | [Rubbish Research Team](https://www.exploit-db.com/) | | 2026-10-21 | [](https://www.exploit-db.com/download/52700) | | | [Synametrics Syncrify 6.2 - Command Execut</description>
     </item>
   </channel>
 </rss>
